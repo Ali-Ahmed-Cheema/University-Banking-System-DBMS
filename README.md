@@ -1,58 +1,62 @@
-🏦 University Banking System – DBMS Project
-
-
+🏬 Superstore Inventory Management System – DBMS Project
 📌 Overview
 
-A university-level Database Management System (DBMS) project designed to model and manage core banking operations in a structured, scalable, and efficient way.
+A university-level Database Management System (DBMS) project designed to model and manage inventory operations of a superstore in a structured, scalable, and efficient manner.
 
-This system simulates real-world banking functionality by integrating:
+This system simulates real-world inventory and sales management by integrating:
 
-A relational database (SQL) for structured data storage
-A Python backend for business logic and processing
-A React frontend for an interactive user experience
+🗄️ SQL Database for structured and normalized data storage
+🐍 Python Backend for business logic and data processing
+⚛️ React Frontend for an interactive and user-friendly interface
+
+The project focuses on applying core DBMS concepts while building a full-stack application.
+
 🎯 Objectives
-Design a normalized relational database
-Ensure data integrity and consistency
-Implement real-world banking operations
-Build a full-stack DBMS-based application
-
-<img width="606" height="108" alt="image" src="https://github.com/user-attachments/assets/85aba9f0-1541-46cf-9850-9db543b5f20d" />
-
-<img width="606" height="606" alt="123" src="https://github.com/user-attachments/assets/34fad5e6-0845-4d01-ac63-653691bd8ab7" />
-
+Design a normalized relational database for a superstore
+Ensure data integrity, accuracy, and consistency
+Implement real-world inventory management workflows
+Build a DBMS-driven full-stack system using SQL, Python, and React
 
 🗂️ Core Entities
 
-The database is structured around the following entities:
-
+The database is structured around the following core entities:
+Product
+Category
+Supplier
+Inventory
+Sales
 Customer
-Account
-Transaction
-Branch
-Loan (optional)
 Employee (optional)
+Store / Branch (optional)
 
 ⚙️ Features
 
-💳 Account Management
-Create new accounts
-View account details
-Manage multiple accounts
+📦 Product & Inventory Management
+Add new products
+Update product details
+Track stock quantity
+Low-stock monitoring
 
-💸 Transactions
-Deposit funds
-Withdraw money
-Transfer between accounts
+🛒 Sales Management
+Record sales transactions
+Update inventory after sales
+Generate sales history
 
-📊 Data Retrieval
-View account balance
-Transaction history
+🏷️ Supplier Management
+Store supplier details
+Link products with suppliers
+
+📊 Data Retrieval & Reports
+View current stock levels
+Product-wise and category-wise reports
+Sales history and summaries
 Filter and query records
-🔐 Data Integrity
 
+🔐 Data Integrity
 Primary & Foreign Keys
 Constraints (NOT NULL, UNIQUE, CHECK)
-Relational consistency
+Referential integrity between entities
+Controlled updates and deletions
 
 🧠 DBMS Concepts Implemented
 ✔️ Relational Schema Design
@@ -60,4 +64,14 @@ Relational consistency
 ✔️ Entity Relationships
 ✔️ Indexing & Optimization
 ✔️ Joins & Views
+✔️ Stored Queries
 ✔️ Transaction Handling
+
+🛠️ Tech Stack
+Database: SQL (MySQL / PostgreSQL)
+Backend: Python
+Frontend: React
+Tools: Git, GitHub
+
+🎓 Academic Purpose
+This project is developed for educational purposes as part of a university DBMS course, focusing on practical implementation of database concepts in a real-world superstore scenario.
